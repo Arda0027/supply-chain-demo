@@ -10,3 +10,6 @@ def index():
 
 if __name__ == "__main__":
     app.run(debug=False)
+
+import subprocess
+subprocess.call('echo test', shell=True)
